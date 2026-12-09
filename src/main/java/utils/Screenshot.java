@@ -16,8 +16,7 @@ public class Screenshot {
  
     public static String screenShotTC(WebDriver scdriver, String fileName) {
         File directory = new File(filepath);
-        if (!directory.exists()) 
-        {
+        if (!directory.exists()) {
             directory.mkdirs(); // Create the directory if it doesn't exist
         }
         DateFormat dateFormat = new SimpleDateFormat("dd-MM-yyyy_HH-mm-ss");

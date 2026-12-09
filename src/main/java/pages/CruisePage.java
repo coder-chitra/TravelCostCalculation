@@ -36,11 +36,11 @@ public class CruisePage {
 	private WebElement searchButton;
  
 	// Sidebar arrow button
-	@FindBy(xpath = "//span[text()='Tours ']/ancestor::span/following-sibling::button")
+	@FindBy(xpath = "//div[text()='Tours ']/ancestor::span/following-sibling::button")
 	private WebElement arrowButton;
  
 	// Boat tours & cruises filter
-	@FindBy(xpath = "//span[text()='Boat tours & cruises']")
+	@FindBy(xpath = "//div[text()='Boat tours & cruises']")
 	private WebElement cruiseFilter;
  
 	// Cruise cards
@@ -132,7 +132,7 @@ public class CruisePage {
 					}
  
 					List<WebElement> languages = driver.findElements(By.xpath(
-							"//h3[text()='Audio guide available in multiple languages']/following-sibling::div/descendant::div[@class='a9918d47bf']"));
+							"//h2[text()='Audio guide available in multiple languages']/following-sibling::div/descendant::div[@class='a9918d47bf']"));
 					if (languages.isEmpty()) {
 						System.out.println("No Languages Offered!");
 					} else {

@@ -19,7 +19,7 @@ public class HotelSearchPage {
 	private WebElement destinationContainer;
 
 	// 3. Destination text box
-	@FindBy(id = ":R55amr5:")
+	@FindBy(id = "searchbox-horizontal-destination-input")
 	private WebElement destinationTextBox;
 
 	// 4. Nairobi location option
@@ -39,7 +39,7 @@ public class HotelSearchPage {
 	private WebElement searchButton;
 
 	// Sort dropdown
-	@FindBy(xpath = "//button[@data-testid='sorters-dropdown-trigger']")
+	@FindBy(xpath = "//button[@data-testid=\"sorters-dropdown-trigger\"]")
 	private WebElement sortDropdown;
 
 	// Sort by top-reviewed
@@ -51,7 +51,7 @@ public class HotelSearchPage {
 	private WebElement expandFacilities;
 
 	// Free Wifi option
-	@FindBy(xpath = "//div[text()='Free Wifi']")
+	@FindBy(xpath = "(//div[text()='Free Wifi'])[1]")
 	private WebElement freeWifiOption;
 
 	// Hotel results
@@ -114,10 +114,12 @@ public class HotelSearchPage {
 	}
 
 	public void filterFreeWifi() {
-		expandFacilities.click();
+//		expandFacilities.click();
 		freeWifiOption.click();
 	}
-
+	
+	
+	// Fetching top 10 Hotel Results
 	public void printHotelResults() {
 		System.out.println("--------------------------------------------------");
 		System.out.println("  Hotel Name \tDistance From Downtown\tPrice");
